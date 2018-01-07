@@ -1,1 +1,2 @@
 # Cours html & css
+Avant de commencer savez-vous que les éléments html ont déjà des propriétés native? Les éléments de type block, inline, list-item ou table vous disent quelque chose? Nous allons voir comment les dénicher pour cela nous avons besoin d'outils d'inspection comme la console du navigateur. Du moment où on connait le type d'élément la mise en forme sera plus simple et logique à mettre en place.
